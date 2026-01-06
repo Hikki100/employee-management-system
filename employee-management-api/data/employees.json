@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "position": "Software Engineer",
+    "salary": 8000000,
+    "createdAt": "2026-01-06T13:39:22.920Z"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "position": "Product Manager",
+    "salary": 12000000,
+    "createdAt": "2026-01-06T13:39:22.920Z"
+  },
+  {
+    "id": 3,
+    "name": "Reze",
+    "email": "Reze@gmail.com",
+    "position": "CEO",
+    "salary": "1000000000000",
+    "createdAt": "2026-01-06T14:33:28.325Z"
+  }
+]
